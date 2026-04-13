@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153715310332",
+    "project_id": "fipperai",
+    "storage_bucket": "fipperai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153715310332:android:59943b70ca6c7d9cfe2179",
+        "android_client_info": {
+          "package_name": "com.judev.fipperai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFbE8xYs6zVCoQZ6jxcGlPwxFXc_RU9XI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
